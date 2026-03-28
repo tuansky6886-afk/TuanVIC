@@ -1,0 +1,22 @@
+# Secrets — KHÔNG commit lên git
+.env
+client_secrets.json
+token.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Output
+output/
+/tmp/
+
+# OS
+.DS_Store
+Thumbs.db

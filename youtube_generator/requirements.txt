@@ -1,0 +1,20 @@
+# YouTube Video Generator — Dependencies
+# Cài đặt: pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────────────────
+anthropic>=0.25.0              # Claude API
+Pillow>=10.0.0                 # Slide & thumbnail generation
+moviepy==1.0.3                 # Video assembly
+edge-tts>=6.1.9                # TTS miễn phí (Microsoft Neural voices)
+
+# ── YouTube Upload ────────────────────────────────────────────────
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+google-auth>=2.23.0
+
+# ── Optional: ElevenLabs TTS (chất lượng cao hơn edge-tts) ───────
+# elevenlabs>=1.0.0
+
+# ── Optional: Subtitle burn-in vào video ─────────────────────────
+# pysrt>=1.1.2
